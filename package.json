@@ -1,17 +1,21 @@
 {
-  "name": "electiq-election-process",
+  "name": "globalvoter",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "vite"
   },
   "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "framer-motion": "^12.6.3",
+    "lucide-react": "^0.460.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "framer-motion": "^12.6.3"
+    "react-router-dom": "^7.0.0"
   },
   "devDependencies": {
     "@types/react": "^19.1.2",
